@@ -1,0 +1,2 @@
+# AIFitness
+My diplom project
